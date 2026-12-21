@@ -39,7 +39,7 @@ struct MenuDialog
 
   std::vector<std::string> GetVersionHistory() const noexcept;
 
-  private:
+  ///Show a random staircase card
   int ExecuteSpecific(const std::vector<std::string>& argv) noexcept;
 };
 

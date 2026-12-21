@@ -16,6 +16,8 @@
 
 
 
+#include <cstdlib>
+
 #include "ui_qtstaircasecardcreatormaindialog.h"
 
 
@@ -36,6 +38,7 @@ void ribi::scc::QtStaircaseCardCreatorMainDialog::something_changed()
 {
   const int n_cols{ui->box_n_cols->value()};
   const int n_rows{ui->box_n_rows->value()};
+  std::srand(ui->box_seed->value());
   StaircaseCard card{n_cols, n_rows};
   card.ShuffleAesthetic();
   ui->grade->display(card.RateAesthetics());

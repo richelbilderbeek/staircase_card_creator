@@ -26,6 +26,7 @@ along with this program. If not, see <http://www.gnu.org/licenses/>.
 
 #include <cassert>
 #include <cmath>
+#include <stdexcept>
 
 #include <QImage>
 
@@ -113,8 +114,7 @@ ribi::scc::StaircaseCard::GetTest(const int i)
       break;
     }
     default:
-      assert(!"Should not get here");
-      throw std::logic_error("ribi::scc::StaircaseCard::GetTes: unknown test index");
+      throw std::logic_error("ribi::scc::StaircaseCard::GetTest: unknown test index");
   }
 
   boost::shared_ptr<StaircaseCard> card {
@@ -390,7 +390,7 @@ ribi::TextCanvas ribi::scc::StaircaseCard::ToTextCanvas() const noexcept
       }
       if ( canvas.GetChar(x+1,y+0) == '|'
         && canvas.GetChar(x+1,y+1) == '+'
-        && canvas.GetChar(x+2,y+2) == '|'
+        && canvas.GetChar(x+1,y+2) == '|'
         && canvas.GetChar(x+0,y+1) == ' '
         && canvas.GetChar(x+2,y+1) == ' '
       )

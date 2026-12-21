@@ -19,7 +19,7 @@ int main(int argc, char* argv[])
 {
   assert(argc >= 0);
   assert(argv[0]);
-  //const std::vector<std::string> args { ribi::MenuDialog::ConvertArguments(argc,argv) };
-  //return ribi::scc::MenuDialog().Execute(args);
+  const std::vector<std::string> args(argv, argv + argc);
+  return ribi::scc::MenuDialog().ExecuteSpecific(args);
 
 }
