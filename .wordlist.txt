@@ -37,3 +37,9 @@ wkt
 wktmap
 wordlist
 yml
+CI
+GoatCounter
+Zensical
+ID
+GPL
+staircase_card_creator
